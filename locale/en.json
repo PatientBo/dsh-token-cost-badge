@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Turn token cost",
+    "description": "Show a completed turn's token usage and estimated CNY cost beside the message actions, with hover details."
+  }
+}

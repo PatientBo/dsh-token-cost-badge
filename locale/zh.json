@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Token 与估算费用",
+    "description": "在每条已完成回复的操作栏显示本轮消耗的 tokens 和按 DeepSeek 公开价估算的人民币费用，悬停可看明细。"
+  }
+}
