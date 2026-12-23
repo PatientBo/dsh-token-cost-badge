@@ -1,0 +1,53 @@
+{
+  "name": "dsh-token-cost-badge",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Show each completed turn's token usage and estimated CNY cost beside the chat message actions.",
+  "license": "MIT",
+  "author": "DSH Token Cost Badge contributors",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PatientBo/dsh-token-cost-badge.git"
+  },
+  "homepage": "https://github.com/PatientBo/dsh-token-cost-badge#readme",
+  "bugs": {
+    "url": "https://github.com/PatientBo/dsh-token-cost-badge/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek",
+    "tokens",
+    "cost"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-chat"
+      ]
+    }
+  }
+}
